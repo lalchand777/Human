@@ -1,0 +1,5 @@
+{
+  "name": "Universal AI Chat",
+  "description": "A Gemini-inspired chat interface supporting custom OpenRouter models and API keys.",
+  "requestFramePermissions": []
+}
